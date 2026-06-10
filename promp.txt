@@ -1,0 +1,20 @@
+1.What is the main objective of this 2D Graphics Editor program?
+2.How is the canvas represented in the program?
+3.Why is a two-dimensional array used for storing the canvas?
+4.What is the purpose of the initCanvas() function?
+5.How does the showCanvas() function display the drawing area?
+6.Explain how the rectangle is drawn using the drawRect() function.
+7.How does the program draw a horizontal line on the canvas?
+8.Describe the logic used in the drawTriangle() function.
+9.How is a circle created using the drawCircle() function?
+10.Why is the math.h header file included in the program?
+11.What is the role of the EMPTY constant in the program?
+12.How does the program delete a rectangle from the canvas?
+13.What happens when the user selects the "Clear Canvas" option?
+14.Why is a menu-driven approach used in this project?
+15.Which programming concepts are demonstrated in this project?
+16.How are loops used for drawing different shapes?
+17.What are the limitations of this text-based graphics editor?
+18.How can boundary checking improve the program's reliability?
+19.What modifications can be made to support additional shapes such as squares or polygons?
+20.What did you learn from developing this 2D Graphics Editor project?
